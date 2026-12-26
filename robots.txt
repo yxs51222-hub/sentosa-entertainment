@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ggjil518-cpu.github.io/sentosa-entertainment/sitemap.xml
